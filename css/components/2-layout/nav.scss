@@ -1,0 +1,262 @@
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 9;
+  background: $primary;
+  color: $white;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 34px;
+  &.active {
+    display: flex;
+    animation: fadeIn 0.3s;
+  }
+  &__inner {
+    width: 100%;
+    max-width: 843px;
+    overflow-y: auto;
+    margin: 0 auto;
+    padding: 240px 0 160px;
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+    &-links {
+      margin-bottom: 80px;
+      li {
+        margin-bottom: 36px;
+        list-style: none;
+        &:last-child {
+          margin: 0;
+        }
+        a {
+          font-size: 2.25em;
+          line-height: 130%;
+          font-weight: 700;
+          color: $white;
+          text-transform: uppercase;
+          &:hover {
+            opacity: 1;
+            color: $main;
+          }
+          &.active {
+            color: $main;
+          }
+        }
+      }
+    }
+    &-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    &-col {
+      width: calc(32% - 10px);
+      max-width: 270px;
+      p {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 16px;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      a {
+        font-weight: 700;
+        color: $white;
+        &:hover {
+          opacity: 1;
+          color: $main;
+        }
+      }
+    }
+    &-buttons {
+      width: calc(68% - 10px);
+      max-width: 560px;
+      p {
+        margin-bottom: 26px;
+        b {
+          font-weight: 700;
+        }
+      }
+    }
+  }
+}
+.burger {
+  display: block;
+  cursor: pointer;
+  @include transition;
+  position: relative;
+  width: 66px;
+  height: 66px;
+  z-index: 10;
+  &:hover {
+    opacity: 0.8;
+  }
+  &::before {
+    top: 30%;
+    width: 50%;
+    height: 3px;
+    border-radius: 3px;
+    background-color: $primary;
+    transition: all 0.3s ease;
+    content: "";
+    position: absolute;
+    left: 50%;
+    @include transformX;
+  }
+  span {
+    top: 50%;
+    width: 50%;
+    height: 3px;
+    border-radius: 3px;
+    background-color: $primary;
+    transition: all 0.3s ease;
+    position: absolute;
+    left: 50%;
+    @include transform;
+    @include transition;
+  }
+  &::after {
+    bottom: 30%;
+    width: 50%;
+    height: 3px;
+    border-radius: 3px;
+    background-color: $primary;
+    transition: all 0.3s ease;
+    content: "";
+    position: absolute;
+    left: 50%;
+    @include transformX;
+  }
+  &.active {
+    &::before {
+      top: 50%;
+      -webkit-transform: translate(-50%, -50%) rotate(45deg);
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+    span {
+      opacity: 0;
+    }
+    &::after {
+      bottom: 50%;
+      -webkit-transform: translate(-50%, 50%) rotate(-45deg);
+      transform: translate(-50%, 50%) rotate(-45deg);
+    }
+  }
+}
+// 1600px
+@mixin nav-xxxxxlg-xxxxxxlg {
+  .nav {
+    &__inner {
+      padding: 190px 0 120px;
+    }
+  }
+}
+// 1380px
+@mixin nav-xxxlg-xxxxlg {
+  .nav {
+    &__inner {
+      max-width: 650px;
+      padding: 170px 0 80px;
+      &-links {
+        margin-bottom: 50px;
+        li {
+          margin-bottom: 24px;
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin nav-xlg-xxlg {
+  .nav {
+    &__inner {
+      max-width: 560px;
+      padding: 160px 0 50px;
+      &-links {
+        margin-bottom: 40px;
+        li {
+          margin-bottom: 18px;
+          a {
+            font-size: 2em;
+          }
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin nav-lg-xlg {
+}
+// 750px
+@mixin nav-sm-md {
+  .nav {
+    &__inner {
+      max-width: unset;
+      &-links {
+        margin-bottom: 35px;
+        li {
+          margin-bottom: 15px;
+          a {
+            font-size: 1.5em;
+          }
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin nav-xsm-sm {
+  .nav {
+    &__inner {
+      max-width: unset;
+      height: 100%;
+      padding: 170px 0 40px;
+      &-links {
+        margin-bottom: 35px;
+        li {
+          margin-bottom: 12px;
+          a {
+            font-size: 1.3em;
+          }
+        }
+      }
+      &-foot {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      &-col {
+        width: 100%;
+        margin-bottom: 24px;
+      }
+      &-buttons {
+        width: 100%;
+        p {
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}
+// 390px
+@mixin nav-xxxsm-xxsm {
+  .nav {
+    &__inner {
+      padding: 150px 0 40px;
+      &-links {
+        margin-bottom: 30px;
+        li {
+          margin-bottom: 10px;
+          a {
+            font-size: 1.1em;
+          }
+        }
+      }
+    }
+  }
+}

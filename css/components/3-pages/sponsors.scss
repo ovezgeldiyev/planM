@@ -1,0 +1,123 @@
+.row2-sponsors {
+  padding: 110px 0;
+  &__col {
+    max-width: 844px;
+    margin: 0 auto;
+  }
+  &Item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 110px;
+    &:nth-child(even) {
+      flex-direction: row-reverse;
+      p {
+        max-width: unset;
+      }
+    }
+    &:last-child {
+      margin: 0;
+    }
+    &__content {
+      width: calc(52% - 15px);
+      max-width: 415px;
+      p {
+        margin-bottom: 1em;
+        &:last-child {
+          margin: 0;
+        }
+      }
+      ul,
+      ol {
+        padding-left: 20px;
+        margin-bottom: 1em;
+        &:last-child {
+          margin: 0;
+        }
+        li {
+          line-height: 140%;
+        }
+      }
+    }
+    &__image {
+      width: calc(48% - 15px);
+      max-width: 380px;
+      display: flex;
+      figure {
+        width: 100%;
+        padding-bottom: 136%;
+        position: relative;
+        img {
+          position: absolute;
+          top: 0;
+          left: 0;
+          @include fullImage;
+        }
+      }
+    }
+    h2 {
+      margin-bottom: 36px;
+    }
+    p {
+      max-width: 382px;
+    }
+  }
+}
+// 1180px
+@mixin row2-sponsors-xlg-xxlg {
+  .row2-sponsors {
+    padding: 90px 0;
+    &Item {
+      margin-bottom: 80px;
+    }
+  }
+}
+// 930px
+@mixin row2-sponsors-md-lg {
+  .row2-sponsors {
+    padding: 70px 0;
+    &Item {
+      margin-bottom: 70px;
+      h2 {
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+// 750px
+@mixin row2-sponsors-sm-md {
+  .row2-sponsors {
+    padding: 50px 0;
+    &Item {
+      margin-bottom: 50px;
+      h2 {
+        margin-bottom: 16px;
+      }
+      p {
+        font-size: 0.9em;
+        line-height: 130%;
+      }
+    }
+  }
+}
+// 650px
+@mixin row2-sponsors-sm-md-extra {
+  .row2-sponsors {
+    &Item {
+      flex-direction: column !important;
+      &__content {
+        width: 100%;
+        max-width: unset;
+        p {
+          max-width: unset;
+        }
+      }
+      &__image {
+        width: 80%;
+        max-width: 360px;
+        order: -1;
+        margin-bottom: 30px;
+      }
+    }
+  }
+}

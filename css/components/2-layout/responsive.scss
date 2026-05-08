@@ -1,0 +1,288 @@
+// 1600px
+@include xxxxxlg-xxxxxxlg {
+  .main {
+    padding-top: 185.56px;
+  }
+  h3 {
+    font-size: 3.5em;
+  }
+  @include header-xxxxxlg-xxxxxxlg;
+  @include nav-xxxxxlg-xxxxxxlg;
+  @include hero-xxxxxlg-xxxxxxlg;
+  @include col1-mentor-xxxxxlg-xxxxxxlg;
+  @include col4-counter-xxxxxlg-xxxxxxlg;
+}
+// 1450px
+@include xxxxlg-xxxxxlg {
+  .button {
+    &.primary {
+      font-size: 18px;
+      line-height: 24px;
+      padding: 12px 40px;
+    }
+    &.secondary {
+      font-size: 18px;
+      line-height: 24px;
+      padding: 12px 40px;
+    }
+  }
+  @include col4-news-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  body {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .main {
+    padding-top: 165.94px;
+  }
+  h3 {
+    font-size: 3em;
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include hero-xxxlg-xxxxlg;
+  @include col4-news-xxxlg-xxxxlg;
+  @include col2-about-xxxlg-xxxxlg;
+  @include col1-mentor-xxxlg-xxxxlg;
+  @include col4-counter-xxxlg-xxxxlg;
+  @include row2-info-xxxlg-xxxxlg;
+  @include col2-impression-xxxlg-xxxxlg;
+  @include col2-contact-xxxlg-xxxxlg;
+  @include footer-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 34px;
+  }
+  h1 {
+    font-size: 2em;
+  }
+  h2 {
+    font-size: 2em;
+  }
+  h3 {
+    font-size: 2.8em;
+  }
+  .main {
+    padding-top: 146.48px;
+  }
+  figcaption {
+    font-size: 0.7em;
+    padding: 9px 14px;
+  }
+  .quickLinks {
+    a {
+      width: 65px;
+      height: 45px;
+      border-width: 2px;
+    }
+  }
+  .button {
+    &.primary {
+      padding: 10px 32px;
+    }
+    &.secondary {
+      padding: 10px 32px;
+    }
+  }
+  .arrowTop {
+    width: 50px;
+    height: 50px;
+    top: 40px;
+  }
+  .modall {
+    padding: 34px;
+    &__inner {
+      padding: 70px 34px;
+      &-close {
+        top: 30px;
+        right: 30px;
+      }
+      &-top {
+        width: 50px;
+        height: 50px;
+        bottom: 30px;
+        right: 30px;
+      }
+    }
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include col1-intro-xlg-xxlg;
+  @include col4-news-xlg-xxlg;
+  @include col2-about-xlg-xxlg;
+  @include col3-partners-xlg-xxlg;
+  @include col4-counter-xlg-xxlg;
+  @include row2-info-xlg-xxlg;
+  @include row2-sponsors-xlg-xxlg;
+  @include col2-impression-xlg-xxlg;
+  @include col2-contact-xlg-xxlg;
+  @include carousel-gallery-xlg-xxlg;
+  @include col2-meet-xlg-xxlg;
+  @include footer-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include hero-md-lg;
+  @include col4-news-md-lg;
+  @include col2-mentor-md-lg;
+  @include col2-about-md-lg;
+  @include col3-partners-md-lg;
+  @include col4-counter-md-lg;
+  @include row2-info-md-lg;
+  @include col4-interview-md-lg;
+  @include row2-sponsors-md-lg;
+  @include col2-impression-md-lg;
+  @include col2-contact-md-lg;
+  @include carousel-gallery-md-lg;
+  @include col2-meet-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  h1 {
+    font-size: 1.7em;
+  }
+  .quickLinks {
+    top: 65%;
+  }
+  .modall {
+    &__inner {
+      padding: 55px 34px;
+    }
+  }
+  @include nav-sm-md;
+  @include hero-sm-md;
+  @include col1-intro-sm-md;
+  @include col2-mentor-sm-md;
+  @include col1-mentor-sm-md;
+  @include row2-sponsors-sm-md;
+  @include col2-impression-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .modall {
+    &__inner {
+      &-top {
+        position: static;
+        margin: 0 0 0 auto;
+      }
+    }
+  }
+  @include hero-sm-md-extra;
+  @include col3-partners-sm-md-extra;
+  @include row2-info-sm-md-extra;
+  @include row2-sponsors-sm-md-extra;
+  @include col2-contact-sm-md-extra;
+  @include col2-meet-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 1.4em;
+  }
+  h2 {
+    font-size: 1.78em;
+  }
+  h3 {
+    font-size: 3em;
+  }
+  .main {
+    padding-top: 133.48px;
+  }
+  .video {
+    &__play {
+      width: 50px;
+      height: 50px;
+      span {
+        &::before {
+          width: 3px;
+        }
+        &::after {
+          width: 3px;
+        }
+      }
+    }
+  }
+  .modall {
+    padding: 0;
+    &__inner {
+      padding: 80px 34px 30px;
+      height: 100%;
+      overflow-y: auto;
+      &.big {
+        overflow: hidden;
+        height: unset;
+      }
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include col4-news-xsm-sm;
+  @include col1-mentor-xsm-sm;
+  @include col4-counter-xsm-sm;
+  @include col2-impression-xsm-sm;
+  @include col1-legal-xsm-sm;
+  @include col1-article-xsm-sm;
+  @include carousel-gallery-xsm-sm;
+  @include col2-meet-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  .auto__container {
+    padding: 0 24px;
+  }
+  h1 {
+    font-size: 1.3em;
+  }
+  h2 {
+    font-size: 1.4em;
+  }
+  .main {
+    padding-top: 114px;
+  }
+  .quickLinks {
+    a {
+      width: 55px;
+      height: 35px;
+    }
+  }
+  .video {
+    &__play {
+      width: 40px;
+      height: 40px;
+      span {
+        &::before {
+          width: 2px;
+        }
+        &::after {
+          width: 2px;
+        }
+      }
+    }
+  }
+  @include header-xxxsm-xxsm;
+  @include nav-xxxsm-xxsm;
+}

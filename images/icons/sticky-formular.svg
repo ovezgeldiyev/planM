@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 68 55">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #dc003a;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" x="23" y="7.5" width="30" height="40"/>
+    </clipPath>
+  </defs>
+  <path class="cls-2" d="M27.5,0c-.5,0-.9,0-1.4,0C11.8.8.4,12.4,0,26.7c0,.3,0,.5,0,.8s0,.5,0,.7c.4,14.9,12.5,26.8,27.5,26.8h40.5V0H27.5Z"/>
+  <g id="Gruppe_43" data-name="Gruppe 43">
+    <g class="cls-4">
+      <g id="Gruppe_maskieren_43" data-name="Gruppe maskieren 43">
+        <path id="Pfad_38" data-name="Pfad 38" class="cls-3" d="M42.9,7.5l.5.3,9.2,9.3.3.7v26.4c-.1,1.6-1.4,3-3,3.2h-24c-1.6-.3-2.9-1.6-3-3.2V10.9c0-1.7,1.3-3.1,3-3.4h16.9ZM41.5,9.8h-15.3c-.4.2-.7.5-.8.9v33.6c.1.5.6.8,1.1.9h23.4c.4-.2.7-.5.8-.9v-25h-6.2c-1.6-.3-2.8-1.5-3-3.1v-6.3ZM49,16.9l-5.2-5.3v4.4c.2.4.5.7.9.9h4.3Z"/>
+        <path id="Pfad_39" data-name="Pfad 39" class="cls-3" d="M30.8,24.1h14.2c.6,0,1.1.7,1,1.3,0,.5-.5,1-1,1h-14.1c-.6,0-1.1-.7-1-1.3,0-.5.4-.9.9-1"/>
+        <path id="Pfad_40" data-name="Pfad 40" class="cls-3" d="M30.8,28.8h14.2c.6,0,1.1.7,1,1.3,0,.5-.5,1-1,1h-14.1c-.6,0-1.1-.7-1-1.3,0-.5.4-.9.9-1"/>
+        <path id="Pfad_41" data-name="Pfad 41" class="cls-3" d="M30.8,33.5h14.2c.6,0,1.1.7,1,1.3,0,.5-.5,1-1,1h-14.1c-.6,0-1.1-.7-1-1.3,0-.5.4-.9.9-1"/>
+        <path id="Pfad_42" data-name="Pfad 42" class="cls-3" d="M30.8,38.1h9.7c.6.1,1.1.7.9,1.4,0,.5-.5.9-1,1h-9.5c-.6-.1-1.1-.8-.9-1.4,0-.5.4-.8.9-.9"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,156 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  &.active {
+    background-color: $primary;
+    .header {
+      &__inner {
+        &-logo {
+          img {
+            opacity: 0;
+            &.light {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+    .burger {
+      &::before {
+        background-color: $white;
+      }
+      &::after {
+        background-color: $white;
+      }
+    }
+  }
+  // &.sticky {
+  //   position: fixed;
+  //   top: 0;
+  //   left: 0;
+  //   width: 100%;
+  //   animation-name: sticky;
+  //   animation-duration: 0.4s;
+  //   box-shadow: 0px 4px 4px 0px #00000021;
+  //   background-color: $white;
+  // }
+  &__inner {
+    padding: 60px 0 34px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 271px;
+      position: relative;
+      z-index: 10;
+      img {
+        transition: 0.3s ease;
+        width: 100%;
+        &.light {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          opacity: 0;
+        }
+      }
+    }
+  }
+}
+// 1600px
+@mixin header-xxxxxlg-xxxxxxlg {
+  .header {
+    &__inner {
+      padding: 40px 0 30px;
+      &-logo {
+        width: 240px;
+      }
+    }
+  }
+}
+// 1380px
+@mixin header-xxxlg-xxxxlg {
+  .header {
+    &__inner {
+      padding: 30px 0;
+      &-logo {
+        width: 220px;
+      }
+    }
+  }
+}
+// 1250px
+@mixin header-xlg-xxlg-extra {
+  .header {
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &::before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      content: "";
+      background-color: $primary;
+      z-index: 10;
+      opacity: 0;
+      transition: 0.3s ease;
+    }
+    &.active {
+      &::before {
+        opacity: 1;
+      }
+    }
+    &__inner {
+      padding: 25px 0 30px;
+      &-logo {
+        width: 190px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+      &-logo {
+        width: 163px;
+      }
+    }
+  }
+}
+// 390px
+@mixin header-xxxsm-xxsm {
+  .header {
+    &__inner {
+      padding: 24px 0;
+      &-logo {
+        width: 130px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

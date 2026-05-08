@@ -1,0 +1,233 @@
+.col2-impression {
+  padding: 30px 0 0 0;
+  &__title {
+    max-width: 846px;
+    margin: 0 auto 100px;
+    h2 {
+      margin-bottom: 36px;
+    }
+    p {
+      max-width: 815px;
+      margin-bottom: 1em;
+      &:last-child {
+        margin: 0;
+      }
+    }
+    ul,
+    ol {
+      padding-left: 20px;
+      margin-bottom: 1em;
+      max-width: 815px;
+      &:last-child {
+        margin: 0;
+      }
+      li {
+        line-height: 140%;
+      }
+    }
+  }
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -7px 34px;
+    button {
+      position: relative;
+      margin: 7px;
+      font-size: 16px;
+      line-height: 25px;
+      font-weight: 700;
+      font-family: $mainFont;
+      cursor: pointer;
+      transition: 0.3s ease;
+      background-color: transparent;
+      text-transform: uppercase;
+      input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+        cursor: pointer;
+        opacity: 0;
+        &:checked ~ span {
+          background-color: $primary;
+          color: $white;
+        }
+      }
+      span {
+        border-radius: 30px;
+        border: 1px solid $primary;
+        padding: 4px 22px;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.3s ease;
+        color: $primary;
+      }
+    }
+  }
+  &__row {
+    margin: 0 -8px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  &__foot {
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+    .button {
+      background-color: $primary;
+    }
+  }
+  &Item {
+    width: calc(50% - 16px);
+    margin: 20px 8px;
+    figure {
+      width: 100%;
+      padding-bottom: 58%;
+      position: relative;
+      margin-bottom: 18px;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+      span {
+        position: absolute;
+        bottom: 16px;
+        right: 16px;
+        display: block;
+        z-index: 1;
+        width: 22px;
+        height: 22px;
+        cursor: pointer;
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          content: "";
+          width: 100%;
+          height: 100%;
+          background: url("../images/icons/cross.svg");
+          background-position: center;
+          background-size: cover;
+          background-repeat: no-repeat;
+          transform: translate(-50%, -50%) rotate(45deg);
+        }
+      }
+    }
+    p {
+      font-size: 16px;
+      line-height: 25px;
+      font-weight: 700;
+    }
+  }
+}
+// 1380px
+@mixin col2-impression-xxxlg-xxxxlg {
+  .col2-impression {
+    &__title {
+      margin-bottom: 70px;
+      h2 {
+        margin-bottom: 24px;
+      }
+    }
+    &__tags {
+      margin-bottom: 20px;
+    }
+    &__foot {
+      padding-top: 60px;
+    }
+  }
+}
+// 1180px
+@mixin col2-impression-xlg-xxlg {
+  .col2-impression {
+    &__title {
+      margin-bottom: 50px;
+    }
+    &__foot {
+      padding-top: 40px;
+    }
+  }
+}
+// 930px
+@mixin col2-impression-md-lg {
+  .col2-impression {
+    &__title {
+      margin-bottom: 40px;
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+    &__foot {
+      padding-top: 30px;
+    }
+    &Item {
+      margin: 15px 8px;
+      figure {
+        span {
+          width: 18px;
+          height: 18px;
+          bottom: 12px;
+          right: 12px;
+        }
+      }
+    }
+  }
+}
+// 750px
+@mixin col2-impression-sm-md {
+  .col2-impression {
+    &__title {
+      margin-bottom: 35px;
+      h2 {
+        margin-bottom: 16px;
+      }
+    }
+    &__tags {
+      margin-bottom: 30px;
+    }
+    &__foot {
+      padding-top: 30px;
+    }
+    &__row {
+      flex-direction: column;
+      margin: 0;
+    }
+    &Item {
+      margin: 0 0 24px 0;
+      width: 100%;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+// 540px
+@mixin col2-impression-xsm-sm {
+  .col2-impression {
+    &__title {
+      margin-bottom: 24px;
+    }
+    &__tags {
+      margin: 0 -5px 30px;
+      button {
+        margin: 5px;
+        span {
+          padding: 4px 20px;
+        }
+      }
+    }
+    &Item {
+      figure {
+        span {
+          width: 16px;
+          height: 16px;
+        }
+      }
+    }
+  }
+}
